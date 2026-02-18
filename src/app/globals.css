@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blueberry: #314B6E;
+  --color-berry-bloom: #5C6B8A;
+  --color-stem-grey: #6E6F73;
+  --color-yogurt: #E7E2DE;
+  --color-plate-white: #F5F6F3;
+  --color-bisque: #EBCDB7;
+  --color-wine:#743014;
+  --color-red: #74070E;
+  --color-vaniya: #F4E3B2;
+  --color-pink:#BDA49B;
+  --color-bordo:#5C0B1B;
+  --color-darkblue:#050b1e;
+}
+
+/* Koyu modun seçici (selector) bazlı çalışacağını belirtiyoruz */
+@variant dark (&:where(.dark, .dark *));
+
+.imgContainer > * {
+  flex: 1 1 auto;
+}
